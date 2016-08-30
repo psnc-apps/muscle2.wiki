@@ -105,10 +105,10 @@ this is explained more thoroughly.
 
 First, download an extension of the `LaplaceExample` that was shown in item 1.4.
 ```shell
- wget http://apps.man.poznan.pl/trac/muscle/raw-attachment/wiki/Tutorials/laplace.zip
- unzip laplace.zip
- cd laplace
- ant
+wget https://github.com/psnc-apps/muscle2/wiki/resources/laplace.tar.gz
+tar xzf laplace.tar.gz
+cd laplace
+ant
 ```
 
 The source of the submodels can be found in `src/laplace`. This example code
@@ -122,7 +122,7 @@ shows how the same code can be reused in different scenarios:
 
 Their coupling is shown in the following diagrams:
 
-[[Image(http://apps.man.poznan.pl/trac/muscle/raw-attachment/wiki/Tutorials/scenarios.png)]]
+![Scenarios](images/scenarios.png)
 
 1. Try the different scenarios and see what the differences are between the configuration files.
 2. Modify the configuration files to get different geometries or transformations. For example (pick one):
@@ -238,17 +238,13 @@ SimpleExample, this doesn't implement the different formal operators of MML, but
 
 ### Running `SimpleExample`
 
- Sender::
-   In `src/java/examples/simplejava/Sender.java` we provide a minimalist kernel written in Java, which sends data (an array of double).
+* **Sender**: in `src/java/examples/simplejava/Sender.java` we provide a minimalist kernel written in Java, which sends data (an array of double).
 
- Receiver::
-   In `src/java/examples/simplejava/ConsoleWriter.java` we provide a simple kernel written in Java. It receives data (an array of double) and prints its content to the standard output.
+* **Receiver**: in `src/java/examples/simplejava/ConsoleWriter.java` we provide a simple kernel written in Java. It receives data (an array of double) and prints its content to the standard output.
 
- CxA (coupling schema)::
-   The configuration `src/cxa/SimpleExample.cxa.rb` configures a minimal CxA which couples the `examples.simplejava.Sender` and `examples.simplejava.ConsoleWriter` kernels.
+* **CxA (coupling schema)**: the configuration `src/cxa/SimpleExample.cxa.rb` configures a minimal CxA which couples the `examples.simplejava.Sender` and `examples.simplejava.ConsoleWriter` kernels.
 
- Execution::
-   To run the simulation defined in src/cxa/SimpleExample.cxa.rb use the following command:
+* **Execution**: to run the simulation defined in src/cxa/SimpleExample.cxa.rb use the following command:
    ```shell
    muscle2 --cxa src/cxa/SimpleExample.cxa.rb --main --allkernels
    ```
