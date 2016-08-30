@@ -1,5 +1,3 @@
-# MUSCLE configuration file
-
 The MUSCLE configuration file, historically called the [Complex Automata](http://www.complex-automata.org/) (CxA) file, specifies what code will be used in a simulation, and how its coupled together. It is actually a Ruby file, so any Ruby syntax will work inside it.
 
 To use it, make a file add kernels to it by giving a name and a Java class that has the submodel implementation
