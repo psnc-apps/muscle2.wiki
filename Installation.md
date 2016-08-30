@@ -1,14 +1,12 @@
-# MUSCLE 2 Installation
-
-We maintain a [[Clusters]] where MUSCLE is already deployed.
+We maintain a [[list of clusters|Clusters]] where MUSCLE is already deployed.
 
 ## Dependencies
 
 In order to install MUSCLE from source, you need
 
-* a recent Java runtime (Java 6 or higher), either [[Open-JDK|http://www.java.com/en/download/index.jsp|Oracle-Java]] or [[http://openjdk.java.net/]];
-* a [[Ruby|http://www.ruby-lang.org/]] interpreter (1.8.7, 1.9.x or 2.0.x);
-* the [[CMake|http://www.cmake.org/]] build system.
+* a recent Java runtime (Java 6 or higher);
+* a [Ruby](http://www.ruby-lang.org/) interpreter
+* the [CMake](http://www.cmake.org/) build system.
 
 CMake is not needed for executing MUSCLE, only for installation.
 
@@ -27,10 +25,11 @@ sudo apt-get install unzip subversion python-dev gfortran openmpi-bin libopenmpi
 ```
 ### Installation of dependencies on Mac OS X
 
-Most dependencies are installed when installing Xcode. In [[MacPorts|http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12|Xcode 5]], the command-line tools are installed by opening Preferences -> Downloads and pressing Install for "Command-line tools". Install the [[http://www.oracle.com/technetwork/java/javase/downloads/index.html|Java Development Kit (JDK) from Oracle]]. Download CMake on [[http://www.cmake.org/cmake/resources/software.html|their website]] or use an installation manager like [[http://mxcl.github.com/homebrew/|HomeBrew]] or [[http://www.macports.org/]]. With HomeBrew, you can run
+Most dependencies are installed when installing Xcode. The command-line tools are installed by typing `xcode-select --install` in the command-line. Install the [Java Development Kit (JDK) from Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Install CMake with [HomeBrew](http://mxcl.github.com/homebrew/):
 ```shell
 brew install cmake
 ```
+
 ### Installation of dependencies on Scientific Linux 5.6
 
 To install all dependencies in a single command, run
@@ -38,8 +37,8 @@ To install all dependencies in a single command, run
 sudo yum install ruby gcc-c++ cmake jdk curl
 ```
 
-'''Note:''' you may need to add the reference to the repository with extra packages. To do this create the file 'epel.repo' in the /etc/yum.repos.d directory. The content of the file may look as follows:
-```shell
+Note: you may need to add the reference to the repository with extra packages. To do this create the file 'epel.repo' in the /etc/yum.repos.d directory. The content of the file may look as follows:
+```ini
 [epel]
 name=Extra Packages for Enterprise Linux 5 - $basearch
 
