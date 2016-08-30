@@ -1,4 +1,4 @@
-There are some [examples provided](Documentation#Examplecode) within the MUSCLE bundle. Example code for kernels can be found in the directories `src/java/examples` and `src/cpp/examples`. There are also prepared configurations for coupled examples CxA (MUSCLE simulations), which can be found in the `src/cxa` directory.
+There are some [examples provided](Home#example-code) within the MUSCLE bundle. Example code for kernels can be found in the directories `src/java/examples` and `src/cpp/examples`. There are also prepared configurations for coupled examples CxA (MUSCLE simulations), which can be found in the `src/cxa` directory.
 
 For more information, please contact < muscle at jorisborgdorff.nl >
 
