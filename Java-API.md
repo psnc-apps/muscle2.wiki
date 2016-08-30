@@ -254,7 +254,7 @@ public class MultiplicationFilter extends muscle.core.conduit.filter.AbstractFil
 }
 ```
 
-In the `muscle.core.conduit.filter` are some examples of filters which are ready to use, they are explained in the [[Configuration section|Configuration]].
+In the `muscle.core.conduit.filter` are some examples of filters which are ready to use, they are explained in the [[Configuration section|MUSCLE configuration file]].
 ### Terminals
 
 A terminal, either a source or a sink, may generate or store values from a conduit. It can be used to perform I/O in a way that is transparent in MUSCLE, so instead of writing to a file, messages can be sent over a conduit and processed by a terminal. It can also be used to test submodels, by studying it in isolation and exactly controlling what messages will be sent or received over the different conduits.
@@ -351,7 +351,7 @@ The second alternative conduit entrance is the asynchronous conduit entrance, wh
 ```
 Whenever a message is sent through this type of entrance the sending submodel does not have to wait until the receiving MUSCLE instance has received the data. This mode of operation slightly increases the latency and involves keeping alive an additional thread. There can be a performance gain if the submodel that sends the data immediately afterwards continues its computations and does not have to wait for input from another submodel. It may also speed up sending multiple messages shortly after each other. The gain will only be noticable if data is sent across multiple MUSCLE instances.
 
-Using the addAsynchronousEntrance call is equivalent to adding the conduit filter "thread" to the beginning of the conduit entrance filter stack, as explained in the [[configuration section|Configuration]]. 
+Using the addAsynchronousEntrance call is equivalent to adding the conduit filter "thread" to the beginning of the conduit entrance filter stack, as explained in the [[configuration section|MUSCLE configuration file]]. 
 ### Dynamic scales
 
 So far, the documentation assumed that a fixed timescale will be used during execution. However, in many cases the timescale will depend on how the submodel dynamics go. If this is the case for one of the submodels, and you are using the `willStop()` method or extending the `Submodel` class, it is possible to override the `getScale()` method instead of specifying the scale in the configuration file. 
