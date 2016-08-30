@@ -16,7 +16,7 @@ The MUSCLE library contains the means to write a submodel and couple it to other
 
 Configuration is done with a Ruby file with some MUSCLE-specific commands, here the coupling can be specified.
 
-* [[MUSCLE configuration file|Configuration]]
+* [[MUSCLE configuration file]]
 
 To compile the model code, MUSCLE should be added to compile path.
 
