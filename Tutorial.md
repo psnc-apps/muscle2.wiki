@@ -1,5 +1,3 @@
-# Tutorial
-
 There are some [examples provided](Documentation#Examplecode) within the MUSCLE bundle. Example code for kernels can be found in the directories `src/java/examples` and `src/cpp/examples`. There are also prepared configurations for coupled examples CxA (MUSCLE simulations), which can be found in the `src/cxa` directory.
 
 For more information, please contact < muscle at jorisborgdorff.nl >
@@ -129,7 +127,7 @@ Their coupling is shown in the following diagrams:
 1. Try the different scenarios and see what the differences are between the configuration files.
 2. Modify the configuration files to get different geometries or transformations. For example (pick one):
  * add a submodel instance so that you get a coupling between West - Middle - East;
- * change the filters and see how it affects the computations (see [[Filter documentation|Configuration#Filters]]); or
+ * change the filters and see how it affects the computations (see [[Filter documentation|Muscle configuration file#Filters]]); or
  * modify the file `src/laplace/filter/InvertFilter` to do something additional (see [[Java filter documentation|Java-API#Filters]])
  * modify the file `src/laplace/terminal/DoubleArraySource.java` to do something additional, such as computing a function instead of sending a fixed number (see [[Java terminal documentation|Java-API#Terminals]]).
 
