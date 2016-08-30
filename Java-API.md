@@ -7,13 +7,13 @@ The computational elements that the Multiscale Modeling Language (MML) defines a
 * filter, for time and datatype filtering; and
 * terminal, for terminating empty conduits.
 
-These elements are all supported in the MUSCLE API. Of these elements, only submodels have the explicit concept of scale. In MUSCLE this is mapped to one temporal scale and multiple spatial scales. The temporal scale is used to determine the simulation time at the current iteration, see the [[configuration documentation|Configuration]] on how to set the scales. Conduits and parameters are used the same in MML-based or free-form code.
+These elements are all supported in the MUSCLE API. Of these elements, only submodels have the explicit concept of scale. In MUSCLE this is mapped to one temporal scale and multiple spatial scales. The temporal scale is used to determine the simulation time at the current iteration, see the [[MUSCLE configuration file]] on how to set the scales. Conduits and parameters are used the same in MML-based or free-form code.
 
 ### Conduits
 
 The conduit is the mechanism in the MUSCLE runtime environment to send data. In the API, the `ConduitEntrance` and `ConduitExit` are accessible. The `ConduitEntrance` is used to send data, while the `ConduitExit` receives data. These entrances and exits, as we call them, can be accessed in two ways. Either they are created in the `addPortals()` method, or they are called on the fly in the code using the `out()` and `in()` methods.
 
-The [[addPortals()|doxygen:muscle/core/kernel/RawInstance#addPortals]] method is called before the submodel starts, so the exits and entrances are stored as fields of your class. The conduit exit and entrance uses Java Generics to define what kind of data will be received or sent, both in the field declaration and in the addExit or addEntrance method. This allows for compile-time and run-time checking of data that is sent over the conduit.
+The `addPortals()` method is called before the submodel starts, so the exits and entrances are stored as fields of your class. The conduit exit and entrance uses Java Generics to define what kind of data will be received or sent, both in the field declaration and in the addExit or addEntrance method. This allows for compile-time and run-time checking of data that is sent over the conduit.
 ```java
 ConduitExit<double[]> exitA;
 ConduitEntrance<double[]> entranceA;
