@@ -26,7 +26,7 @@ w.couple(r, {'dataOut' => 'dataIn', 'otherOut' => 'other'})
 ```
 If the conduit entrance and exit have the same name, the second argument of `couple` is optional.
 
-## Non-Java instances
+** Non-Java instances
 
 For non-Java instances that use the MUSCLE API, the Ruby classes `NativeInstance` (any executable binary), `PythonInstance` (Python script), `MPIInstance` (executable binary using MPI), and `MatlabInstance` (Matlab script) may be used. The first parameter of the constructor is the instance name, the second is the executable or script.
 For a normal executable, for example:
@@ -60,7 +60,7 @@ For Python:
 ```ruby
 w = PythonInstance.new('w', 'myscript.py')
 ```
-### Filters
+*** Filters
 
 If a conduit filter should be applied to a conduit, these can be added as a list as the last argument of `couple`:
 ```ruby
@@ -108,7 +108,7 @@ For large data sets it may increase performance to split the data into multiple 
 w.couple(r, {'dataOut' => 'dataIn'}, ['serialize','chunk_16','compress','thread'], ['decompress','dechunk_16','deserialize'])
 ```
 
-### Terminals
+*** Terminals
 
 It may be convenient to couple a submodel to dummy terminals, to evaluate its individual behavior, or to read a message from file instead of receiving it from another submodel. A terminal is initialized by calling
 
