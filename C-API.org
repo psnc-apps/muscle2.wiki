@@ -1,6 +1,6 @@
 The C API of MUSCLE is a subset of the C++ API, the C API is again a subset of the Java API. Because the core of MUSCLE is written in Java, any C++ executable will communicate with Java code, but this is hidden in the API. In both cases, the include path is `$MUSCLE_HOME/include`.
 
-## C API
+* C API
 
 The header file for the C API is `muscle2/cmuscle.h`. The functions there are limited, but they should be sufficient for most needs:
 ```c
@@ -34,7 +34,7 @@ After this, any code can be written. The `MUSCLE_Kernel_Name` function gives the
 
 The send and receive functions can transport several datatypes, which are enumerated in `muscle2/muscle_types.h`. For reference, it takes the following datatypes
 | `muscle_datatype_t` | C/C++ data type |  Java data type  | maximum size |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | `MUSCLE_DOUBLE` | `double *` | `double[]` | 134e6 values  |
 | `MUSCLE_FLOAT` | `float *` | `float[]` | 268e6 values |
 | `MUSCLE_INT32` | `int *` | `int[]` | 268e6 values |
@@ -82,7 +82,7 @@ for (int i = 0; !MUSCLE_Will_Stop(); i++) {
 // data is on the stack; it will be freed automatically
 ```
 
-### MUSCLE and MPI
+** MUSCLE and MPI
 
 Depending on the MPI implementation, MUSCLE_Init should be called before MPI_Init. This may generate a warning about forking, but as long as the submodel produces correct results this can be ignored. When using MPI, MUSCLE calls only do their operations in rank 0, calls from other ranks are ignored. This means that the data should be gathered with MPI before a `MUSCLE_Send` and broadcasted after a `MUSCLE_Receive`. The functions `MUSCLE_Kernel_Name`, `MUSCLE_Get_Property`, and `MUSCLE_Will_Stop` cannot give a meaningful result in other ranks than rank 0 so
 calling them from other ranks results in undefined behavior (and should be prevented). Their result can then be propagated with MPI in your code, if needed.
@@ -117,7 +117,7 @@ MUSCLE_Barrier_Destroy(barrier);
 ```
 This paradigm is used in `src/cpp/examples/simplempi/sender.c`.
 
-## C++ API
+* C++ API
 
 The C++ API resembles the C API but it is more extensive. Relevant header files are `muscle2/cppmuscle.hpp` and `muscle2/complex_data.hpp`. All functions included `cppmuscle.hpp` are static, so the API can only be used for one submodel per executable. The following functions are available:
 ```c
@@ -147,7 +147,7 @@ void muscle::util::barrier_destroy(char *barrier);
 ```
 `init`, `finalize`, `will_stop`, `send`, `receive`, `get_property`, `kernel_name`, `barrier_init`, `barrier`, and `barrier_destroy` behave exactly as their C counterparts. Since scientific data is often vectors of doubles, there are two new convenience functions to send or receive only double vectors. Vectors are safer than arrays memory-wise and they do range-checking. If other vector methods are of interest to you, send us [[mailto:j.borgdorff@uva.nl|an email]]. Except for vectors, the data that is received must be freed by MUSCLE by calling `free_data` with the received pointer and the datatype of the received pointer.
 
-### Complex data
+** Complex data
 
 In addition to the datatypes that are available in the C API, the C++ API can also receive a `MUSCLE_COMPLEX` type. This will receive a `muscle::ComplexData` object, defined in the `muscle2/complex_data.hpp` header file. This `ComplexData` is used when the sender of a message sends different data than an array. A Java sender might send a 2-D array of doubles, for instance. In the enum `muscle_complex_t` all possible types are listed. For the moment only arrays and matrices are supported. Working with `ComplexData` goes as follows, for example with a two-dimensional double array
 ```c
@@ -202,7 +202,7 @@ for (int x = 0; x < dims[0]; x++) {
 muscle::env::send("matrixOut", &cdata, cdata.length(), MUSCLE_COMPLEX);
 ```
 
-### Logger
+** Logger
 
 MUSCLE provides logging facilities for C++. The functions are all static.
 ```c
