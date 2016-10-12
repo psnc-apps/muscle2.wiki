@@ -68,7 +68,7 @@ w.couple(r, {'dataOut' => 'dataIn'}, ['muscle.core.conduit.filter.MultiplyDouble
 ```
 In the example, the MUSCLE filter `MultiplyDoubleFilter` is applied, which multiplies each double with a value, in this case 0.5. For user defined filters, one double argument may be given, separated from the class name by an underscore. MUSCLE supplies some filters in package `muscle.core.conduit.filter`:
 | Filter                | Class                             | Arguments           | Message datatype    | Behavior | 
-| ---                   | ---                               | ---                 | ---                 | --- | 
+|---|---|---|---|---| 
 | `null`                | `NullFilter`                      | none                | any                 | Removes all incoming messages| 
 | `pipe`                | `PipeFilter`                      | none                | any                 | Forwards all incoming messages unchanged| 
 | `console`             | `ConsoleWriterFilter`             | none                | any                 | Prints all messages to console and forwards them| 
