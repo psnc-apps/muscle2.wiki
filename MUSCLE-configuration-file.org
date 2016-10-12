@@ -36,7 +36,7 @@ w = NativeInstance.new('w', '/path/to/w')
 
 Optional parameters may also be provided:
 | Parameter | Meaning | Example | Recognized by class | 
-| --- | --- | --- | --- | 
+|---|---|---|---| 
 |  `args` |  Arguments to the script or executable |  `'param1 param2'` |  All | 
 |  `java_class` |  Custom Java subclass of `NativeKernel` |  `'uni.dep.MyKernel'` |  All | 
 |  `mpiexec` |  Command to run MPI |  `'mpiexec'` |  `MPIInstance` | 
