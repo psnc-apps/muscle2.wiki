@@ -4,6 +4,8 @@
 
 *J. Borgdorff, M. Mamonski, B. Bosak, K. Kurowski, M. Ben Belgacem, B. Chopard, D. Groen, P. V. Coveney, and A. G. Hoekstra, "Distributed multiscale computing with MUSCLE 2, the Multiscale Coupling Library and Environment", Journal of Computational Science. 5 (2014) 719–731. doi:[10.1016/j.jocs.2014.04.004](http://dx.doi.org/10.1016/j.jocs.2014.04.004).*
 
+***
+
 A previous conference article is:
 
 *J. Borgdorff, M. Mamonski, B. Bosak, D. Groen, M. Ben Belgacem, K. Kurowski, et al., "Multiscale Computing with the Multiscale Modeling Library and Runtime Environment", Procedia Computer Science. 18 (2013) 1097–1105. doi:[10.1016/j.procs.2013.05.275](http://dx.doi.org/10.1016/j.procs.2013.05.275).*
@@ -16,6 +18,8 @@ Its use in a larger infrastructure context is described here:
 
 *S. J. Zasada, M. Mamonski, D. Groen, J. Borgdorff, I. Saverchenko, T. Piontek, et al., Distributed Infrastructure for Multiscale Computing, in: 2012 IEEE/ACM 16th International Symposium on Distributed Simulation and Real Time Applications (DS-RT), IEEE, 2012: pp. 65–74. doi:[10.1109/DS-RT.2012.17](http://dx.doi.org/10.1109/DS-RT.2012.17).*
 
+***
+
 ## Multiscale modelling
 
 The theory and formalization that lies at the basis of MUSCLE is formed by the Multiscale Modelling and Simulation Framework. It is explained here:
@@ -25,6 +29,8 @@ The theory and formalization that lies at the basis of MUSCLE is formed by the M
 *B. Chopard, J. Borgdorff, A.G. Hoekstra, A framework for multi-scale modelling, Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences. 372 (2014). doi:[10.1098/rsta.2013.0378](http://dx.doi.org/10.1098/rsta.2013.0378).*
 
 *M. Ben Belgacem, B. Chopard, J. Borgdorff, M. Mamonski, K. Rycerz, D. Harezlak, Distributed Multiscale Computations Using the MAPPER Framework, Procedia Computer Science. 18 (2013) 1106–1115. doi:[10.1016/j.procs.2013.05.276](http://dx.doi.org/10.1016/j.procs.2013.05.276).*
+
+***
 
 ## Applications
 
@@ -53,6 +59,8 @@ The following applications are known to use MUSCLE 2 (if you are also using MUSC
 **Reverse-engineering of gene-regulatory networks:**
 
 *A. Mizeranschi, N. Kennedy, P. Thompson, H. Zheng, W. Dubitzky, The Influence of Network Topology on Reverse-engineering of Gene-regulatory Networks, Procedia Computer Science. 29 (2014) 410–421. doi:[10.1016/j.procs.2014.05.037](http://dx.doi.org/10.1016/j.procs.2014.05.037).*
+
+***
 
 ## Miscellaneous
 
