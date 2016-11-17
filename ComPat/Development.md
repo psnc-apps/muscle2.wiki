@@ -1,0 +1,1 @@
+![GitFlow](ComPat/images/muscle-git-flow.png)
