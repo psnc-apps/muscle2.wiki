@@ -1,1 +1,1 @@
-* [[Compat]]
+* [[ComPat]]
