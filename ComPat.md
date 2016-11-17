@@ -1,0 +1,1 @@
+### In this section we include information specific to development and usage of MUSCLE2 within the ComPat project. 
