@@ -104,13 +104,13 @@ set     version      "compat-1.0"
 ```
 
 ## Location of modules
-All ComPat modules should be created in the `Modules` directory being the 1st-level subdirectory of the ComPat shared directory ($COMPAT_SHARED). For the QCG purposes, the same directory - so the same set of modules - should be linked to the hidden .qcg-modules subdirectory as well. 
+All ComPat modules should be created in the `Modules` directory being the 1st-level subdirectory of the ComPat shared directory `($COMPAT_SHARED)`. For the QCG purposes, the same directory - so the same set of modules - should be linked to the hidden .qcg-modules subdirectory as well. 
 
-With the jobs started by QCG, the defined modules will be added to MODULES_PATH automatically and available to easy use in executed tasks. In case of jobs not submitted by QCG, MODULES_PATH should be manually prepended with the $COMPAT_SHARED/Modules. 
+With the jobs started by QCG, the defined modules will be added to `MODULES_PATH` automatically and available to easy use in executed tasks. In case of jobs not submitted by QCG, `MODULES_PATH` should be manually prepended with the `$COMPAT_SHARED/Modules`. 
 
 For MUSCLE2, in the simplest case (without specifying a version) the module should be available under the following command:
 ```shell
 module load compat/common/muscle2
 ```
-Thus, the module file for such a case should be stored in $COMPAT_SHARED/Modules/compat/common/muscle2.
+Thus, the module file for such a case should be stored in `$COMPAT_SHARED/Modules/compat/common/muscle2`.
 All version-specific modulefiles should be stored in subdirectories of that directory. 
