@@ -52,6 +52,8 @@ For such a configuration, the build process may be invoked in the following way:
 ```
 If succeeded, MUSCLE2 will be installed to `$INSTALL_PREFIX/LAST_GIT_TAG_NAME` directory.
 
+Note: The presented build configuration doesn't enable performance counters required by Allinea tools. In order to enable them add -p option to ./build.sh command.
+
 #Modules
 In the EEE MUSCLE2 should be available to use after loading special ComPat environment module.
 
