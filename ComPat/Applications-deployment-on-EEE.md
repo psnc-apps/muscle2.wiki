@@ -6,9 +6,9 @@ In order to enable group work with applications, the applications should be depl
 ## Modules
 Since the applications often have multiple dependencies and they need to utilise specific environment settings, the handy solution is to employ Environment Modules to configure the runtime environment of particular applications.
 
-All ComPat modules should be created in the `Modules` directory being the 1st-level subdirectory of the ComPat shared directory `($COMPAT_SHARED)`. For the QCG purposes, the same directory - so the same set of modules - should be linked to the hidden .qcg-modules subdirectory as well.
+All ComPat modules should be created in the `Modules` directory being the 1st-level subdirectory of the ComPat shared directory `($COMPAT_SHARED)`. For the QCG purposes, the same directory - so the same set of modules - should be linked to the hidden `.qcg-modules` subdirectory as well.
 
-For the application modules there should be a special directory/file structure preserved. In principle the applications' modules should go int the `$COMPAT_SHARED/Modules/compat/apps/APPLICATION_DOMAIN` directory.
+For the application modules there should be a special directory/file structure preserved. In principle the applications' modules should go into the `$COMPAT_SHARED/Modules/compat/apps/APPLICATION_DOMAIN` directory.
 
 ### Example - SimpleExample app from the MUSCLE2 distribution
 The following script presents very simplistic module for the example MUSCLE2 application. In this script we load only one module that configure the MUSCLE2 settings. In real applications developers will need to load more modules (e.g. MPI libs, solvers) or make other environment configuration (e.g. set environment variables).
@@ -84,9 +84,9 @@ The following QCG-Simple description presents an example script that may be used
 #QCG output=output
 #QCG error=error
 
-## Notyifing change of job states
+##Notyifing change of job states
 ##QCG notify=mailto:someacc@somedomain
-## Watching
+##Watching
 ##QCG watch-output=mailto:someacc|xmpp:someacc,how_often,file|expr
 ##QCG stage-in-file=ntf_file
 ```
