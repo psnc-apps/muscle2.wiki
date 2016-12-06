@@ -60,7 +60,7 @@ The following QCG-Simple description presents an example script that may be used
 #QCG note=SimpleExample
 #QCG name=SE
 
-#QCG grant=plgbosak
+#QCG grant=qcgdevtests3
 #QCG host=eagle
 #QCG walltime=PT5M
 #QCG queue=plgrid-testing
@@ -92,7 +92,7 @@ qcg-sub SimpleExample.qcg
 ### Submission with JobProfile (XML) description (the old way)
 
 ```XML
-<qcgJob appId="MAPPER" xmlns:jxb="http://java.sun.com/xml/ns/jaxb" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" project="qcgdevtests3">
+<qcgJob appId="SimpleExample" xmlns:jxb="http://java.sun.com/xml/ns/jaxb" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" project="qcgdevtests3">
   <task persistent="true" taskId="task">
     <requirements>
       <topology>
@@ -133,7 +133,7 @@ qcg-sub SimpleExample.qcg
         </directory>
       </stageInOut>
       <environment>
-        <variable name="QCG_MODULES_LIST">compat/common/muscle2</variable>
+        <variable name="QCG_MODULES_LIST">compat/apps/examples/simpleexample</variable>
       </environment>
     </execution>
     <executionTime>
