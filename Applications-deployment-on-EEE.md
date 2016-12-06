@@ -67,10 +67,14 @@ The following QCG-Simple description presents an example script that may be used
 #QCG nodes=1:2
 #QCG persistent
 
-## Start job using the muscle2 application
+#############################################
+## Start job using the muscle2 application ##
+#############################################
 #QCG application=muscle2
 
-## load default module for the selected app in the preprocess phase
+######################################################################
+## load default module for the selected app in the preprocess phase ## 
+######################################################################
 #QCG preprocess=module load compat/apps/examples/simpleexample 
 
 #QCG argument=SimpleExample.cxa.rb
