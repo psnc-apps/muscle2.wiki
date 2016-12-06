@@ -1,0 +1,1 @@
+The following section presents a proposed way of MUSCLE2 applications deployment on computing resources. This instruction assumes that MUSCLE2 was installed accordingly with the [[Deployment on EEE]] document. In particular the instruction should be applicable for the deployments of applications on the EEE resources. 
