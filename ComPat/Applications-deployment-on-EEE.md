@@ -83,12 +83,6 @@ The following QCG-Simple description presents an example script that may be used
 
 #QCG output=output
 #QCG error=error
-
-##Notyifing change of job states
-##QCG notify=mailto:someacc@somedomain
-##Watching
-##QCG watch-output=mailto:someacc|xmpp:someacc,how_often,file|expr
-##QCG stage-in-file=ntf_file
 ```
 The QCG job may be submitted with QCG-SimpleClient. If stored as SimpleExample.qcg the command will look as follows:
 ```
