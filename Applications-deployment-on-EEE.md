@@ -73,8 +73,8 @@ The following QCG-Simple description presents an example script that may be used
 ## load default module for the selected app in the preprocess phase
 #QCG preprocess=module load compat/apps/examples/simpleexample 
 
-#QCG argument=../SimpleExample.cxa.rb
-#QCG stage-in-file=../SimpleExample.cxa.rb
+#QCG argument=SimpleExample.cxa.rb
+#QCG stage-in-file=SimpleExample.cxa.rb
 #QCG stage-out-dir=. -> results
 
 #QCG output=output
