@@ -94,3 +94,57 @@ The QCG job may be submitted with QCG-SimpleClient. If stored as SimpleExample.q
 ```
 qcg-sub SimpleExample.qcg
 ```
+
+### Submission with JobProfile (XML) description (the old way)
+
+```XML
+<qcgJob appId="MAPPER" xmlns:jxb="http://java.sun.com/xml/ns/jaxb" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" project="qcgdevtests3">
+  <task persistent="true" taskId="task">
+    <requirements>
+      <topology>
+        <processes processesId="" masterGroup="true">
+          <processesMap slotsPerNode="2">
+            <processesPerNode>2</processesPerNode>
+          </processesMap>
+          <candidateHosts>
+            <hostName>eagle</hostName>
+          </candidateHosts>
+          <reservation type="LOCAL">NO_RESERVATION</reservation>
+        </processes>
+      </topology>
+    </requirements>
+    <execution type="mapper">
+      <executable>
+        <application name="muscle2"/>
+      </executable>
+      <arguments>
+        <value>SimpleExample.cxa.rb</value>
+      </arguments>
+      <stdout>
+        <directory>
+          <location type="URL">gsiftp://qcg.man.poznan.pl/~/COMPAT/MuscleTests/SimpleExample/output-${JOB_ID}-${TASK_ID}</location>
+        </directory>
+      </stdout>
+      <stderr>
+        <directory>
+          <location type="URL">gsiftp://qcg.man.poznan.pl/~/COMPAT/MuscleTests/SimpleExample/error-${JOB_ID}-${TASK_ID}</location>
+        </directory>
+      </stderr>
+      <stageInOut>
+        <file name="SimpleExample.cxa.rb" type="in">
+          <location type="URL">gsiftp://qcg.man.poznan.pl/~/COMPAT/MuscleTests/SimpleExample/SimpleExample.cxa.rb</location>
+        </file>
+        <directory name="." type="out">
+          <location type="URL">gsiftp://qcg.man.poznan.pl/~/COMPAT/MuscleTests/SimpleExample/results-${JOB_ID}-${TASK_ID}</location>
+        </directory>
+      </stageInOut>
+      <environment>
+        <variable name="QCG_MODULES_LIST">compat/common/muscle2</variable>
+      </environment>
+    </execution>
+    <executionTime>
+      <executionDuration>P0Y0M0DT0H05M</executionDuration>
+    </executionTime>
+  </task>
+</qcgJob>
+```
