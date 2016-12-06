@@ -48,7 +48,7 @@ The module should be placed somewhere into `$COMPAT_SHARED/Modules/compat/apps` 
 
 Such a module could be loaded then with the following command: 
 ```shell
-module load compat/apps/examples/simpleexample/eagle/default
+module load compat/apps/examples/simpleexample/inula/default
 ```
 
 ## Submission with QCG
@@ -61,7 +61,7 @@ The following QCG-Simple description presents an example script that may be used
 #QCG name=SE
 
 #QCG grant=qcgdevtests3
-#QCG host=eagle
+#QCG host=inula
 #QCG walltime=PT5M
 #QCG queue=plgrid-testing
 #QCG nodes=1:2
@@ -90,6 +90,7 @@ qcg-sub SimpleExample.qcg
 ```
 
 ### Submission with JobProfile (XML) description (the old way)
+The QCG job may be also defined using a XML description called JobProfile. The following XML allows to define the same job as above in a different manner.
 
 ```XML
 <qcgJob appId="SimpleExample" xmlns:jxb="http://java.sun.com/xml/ns/jaxb" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" project="qcgdevtests3">
@@ -101,7 +102,7 @@ qcg-sub SimpleExample.qcg
             <processesPerNode>2</processesPerNode>
           </processesMap>
           <candidateHosts>
-            <hostName>eagle</hostName>
+            <hostName>inula</hostName>
           </candidateHosts>
           <reservation type="LOCAL">NO_RESERVATION</reservation>
         </processes>
@@ -142,3 +143,8 @@ qcg-sub SimpleExample.qcg
   </task>
 </qcgJob>
 ```
+The submission of JobProfile description with QCG-Client requires -X switch:
+```
+qcg-sub -X SimpleExample.xml
+```
+
