@@ -52,9 +52,9 @@ module load compat/apps/examples/simpleexample/inula/default
 ```
 
 ## Submission with QCG
-In order to provide flexibility for development of applications, MUSCLE2 is exposed in QCG as a separate application-like item. The users may use it as any other QCG application that takes input file as a parameter - in case of MUSCLE it would be a *.cxa.rb file. The special settings for the domain applications can be loaded during the preprocessing directly from the job description. In particular the preprocessing phase may include loading a specific module. Thanks to such a solution, the users may freely play with their own applications. They can easily change or create new modules for their concrete application. 
+In order to provide flexibility for development of applications, MUSCLE2 is exposed in QCG as a separate application-like item. The users may use it as any other QCG application that takes input file as a parameter - in case of MUSCLE it would be a *.cxa.rb file. The special settings for the domain applications can be loaded during the preprocessing directly from the job description. In particular the preprocessing phase may include loading a specific module. Thanks to such a solution, the users may freely play with their own applications. 
 
-The following QCG-Simple description presents an example script that may be used to execute SimpleExample application.
+The following QCG-Simple description presents an example script that may be used to execute SimpleExample application on the inula cluster.
 
 ```
 #QCG note=SimpleExample
